@@ -46,7 +46,7 @@
             {
               "id": "fld-1a2cccdc6ba-5",
               "key": "name",
-              "name": "员工名",
+              "name": "员工姓名",
               "comment": "",
               "dataType": "VARCHAR",
               "length": "",
@@ -62,6 +62,19 @@
               "name": "员工级别",
               "comment": "",
               "dataType": "SMALLINT",
+              "length": "",
+              "scale": "",
+              "primaryKey": false,
+              "notNull": false,
+              "autoIncrement": false,
+              "defaultValue": ""
+            },
+            {
+              "id": "fld-1a2ccde33cd-0",
+              "key": "department_id",
+              "name": "部门id",
+              "comment": "",
+              "dataType": "VARCHAR",
               "length": "",
               "scale": "",
               "primaryKey": false,
@@ -131,6 +144,41 @@
               "defaultValue": ""
             }
           ]
+        },
+        {
+          "id": "tbl-1a2ccdea55f-1",
+          "key": "department",
+          "name": "部门",
+          "comment": "",
+          "groupId": "grp-1a2ccccba12-1",
+          "fields": [
+            {
+              "id": "fld-1a2ccded689-2",
+              "key": "id",
+              "name": "部门id",
+              "comment": "",
+              "dataType": "VARCHAR",
+              "length": "",
+              "scale": "",
+              "primaryKey": true,
+              "notNull": false,
+              "autoIncrement": false,
+              "defaultValue": ""
+            },
+            {
+              "id": "fld-1a2ccdf0539-3",
+              "key": "name",
+              "name": "部门名称",
+              "comment": "",
+              "dataType": "VARCHAR",
+              "length": "",
+              "scale": "",
+              "primaryKey": false,
+              "notNull": false,
+              "autoIncrement": false,
+              "defaultValue": ""
+            }
+          ]
         }
       ],
       "tableOverrides": [],
@@ -142,7 +190,17 @@
       ],
       "groupOverrides": [],
       "deletedRelations": [],
-      "relationOverrides": []
+      "relationOverrides": [
+        {
+          "id": "dbManer-rel-1a2ccdf4d8a-4",
+          "relation": "n:1",
+          "diagram": "默认关系图",
+          "sourceTable": "stuff",
+          "sourceField": "department_id",
+          "targetTable": "department",
+          "targetField": "id"
+        }
+      ]
     }
   }
 }
