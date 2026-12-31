@@ -1,0 +1,17 @@
+{
+  "dataTypeMapping": {
+    "mappings": []
+  },
+  "dbConn": [],
+  "dbConns": [],
+  "describe": "",
+  "diagrams": [],
+  "domains": [],
+  "entities": [],
+  "name": "水电站",
+  "profile": {
+    "dataTypeSupports": []
+  },
+  "version": "",
+  "viewGroups": []
+}
