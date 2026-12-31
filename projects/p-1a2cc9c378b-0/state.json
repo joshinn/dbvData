@@ -44,19 +44,6 @@
               "defaultValue": ""
             },
             {
-              "id": "fld-1a2cccdc6ba-5",
-              "key": "name",
-              "name": "员工姓名",
-              "comment": "",
-              "dataType": "VARCHAR",
-              "length": "",
-              "scale": "",
-              "primaryKey": false,
-              "notNull": false,
-              "autoIncrement": false,
-              "defaultValue": ""
-            },
-            {
               "id": "fld-1a2cccdfdfc-6",
               "key": "level",
               "name": "员工级别",
