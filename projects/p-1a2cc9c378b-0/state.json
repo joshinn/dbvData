@@ -1,206 +1,276 @@
 {
+  "version": 1,
   "entry": {
-    "databases": [
-      {
-        "database": "公司",
-        "dbTypeId": "",
-        "driver": "dm.jdbc.driver.DmDriver",
-        "endpoint": "",
-        "engine": "达梦 DM",
-        "engineKey": "dm",
-        "host": "",
-        "id": "db-1a2ccccba12-0",
-        "name": "company",
-        "port": null
-      }
-    ],
-    "description": "",
-    "fileName": "水电站.json",
     "id": "p-1a2cc9c378b-0",
+    "fileName": "水电站.json",
     "importedAtMs": 1798729119627,
     "name": "水电站",
+    "description": "",
+    "databases": [
+      {
+        "id": "db-1a2ccccba12-0",
+        "name": "company",
+        "engine": "达梦 DM",
+        "engineKey": "dm",
+        "driver": "dm.jdbc.driver.DmDriver",
+        "host": "196.167.1.184",
+        "port": 8899,
+        "database": "公司",
+        "endpoint": "196.167.1.184:8899",
+        "dbTypeId": ""
+      }
+    ],
     "schema": {
+      "deletedTables": [],
+      "addedTables": [
+        {
+          "id": "tbl-1a2cccce9e6-2",
+          "key": "stuff",
+          "name": "员工",
+          "comment": "",
+          "groupId": "grp-1a2ccccba12-1",
+          "fields": [
+            {
+              "id": "fld-1a2cccd9565-4",
+              "key": "id",
+              "name": "员工id",
+              "comment": "",
+              "dataType": "VARCHAR",
+              "length": "",
+              "scale": "",
+              "primaryKey": true,
+              "notNull": false,
+              "autoIncrement": false,
+              "defaultValue": ""
+            },
+            {
+              "id": "fld-1a2cccdc6ba-5",
+              "key": "name",
+              "name": "员工名",
+              "comment": "",
+              "dataType": "VARCHAR",
+              "length": "",
+              "scale": "",
+              "primaryKey": false,
+              "notNull": false,
+              "autoIncrement": false,
+              "defaultValue": ""
+            },
+            {
+              "id": "fld-1a2cccdfdfc-6",
+              "key": "level",
+              "name": "员工级别",
+              "comment": "",
+              "dataType": "SMALLINT",
+              "length": "",
+              "scale": "",
+              "primaryKey": false,
+              "notNull": false,
+              "autoIncrement": false,
+              "defaultValue": ""
+            },
+            {
+              "id": "fld-1a2ccde33cd-0",
+              "key": "department_id",
+              "name": "部门id",
+              "comment": "",
+              "dataType": "VARCHAR",
+              "length": "",
+              "scale": "",
+              "primaryKey": false,
+              "notNull": false,
+              "autoIncrement": false,
+              "defaultValue": ""
+            },
+            {
+              "id": "fld-1a2cd14411a-4",
+              "key": "computer_id",
+              "name": "电脑id",
+              "comment": "",
+              "dataType": "VARCHAR",
+              "length": "",
+              "scale": "",
+              "primaryKey": false,
+              "notNull": false,
+              "autoIncrement": false,
+              "defaultValue": ""
+            }
+          ]
+        },
+        {
+          "id": "tbl-1a2cccd5df1-3",
+          "key": "car",
+          "name": "公车",
+          "comment": "",
+          "groupId": "grp-1a2ccccba12-1",
+          "fields": [
+            {
+              "id": "fld-1a2ccce38d9-7",
+              "key": "id",
+              "name": "公车id",
+              "comment": "",
+              "dataType": "VARCHAR",
+              "length": "",
+              "scale": "",
+              "primaryKey": true,
+              "notNull": false,
+              "autoIncrement": false,
+              "defaultValue": ""
+            },
+            {
+              "id": "fld-1a2ccce6cba-8",
+              "key": "brand",
+              "name": "品牌",
+              "comment": "",
+              "dataType": "VARCHAR",
+              "length": "",
+              "scale": "",
+              "primaryKey": false,
+              "notNull": false,
+              "autoIncrement": false,
+              "defaultValue": ""
+            },
+            {
+              "id": "fld-1a2ccceb0a2-9",
+              "key": "car_no",
+              "name": "车牌号",
+              "comment": "",
+              "dataType": "VARCHAR",
+              "length": "",
+              "scale": "",
+              "primaryKey": false,
+              "notNull": false,
+              "autoIncrement": false,
+              "defaultValue": ""
+            },
+            {
+              "id": "fld-1a2cccf1b24-a",
+              "key": "seat_count",
+              "name": "座位数",
+              "comment": "",
+              "dataType": "SMALLINT",
+              "length": "",
+              "scale": "",
+              "primaryKey": false,
+              "notNull": false,
+              "autoIncrement": false,
+              "defaultValue": ""
+            }
+          ]
+        },
+        {
+          "id": "tbl-1a2ccdea55f-1",
+          "key": "department",
+          "name": "部门",
+          "comment": "",
+          "groupId": "grp-1a2ccccba12-1",
+          "fields": [
+            {
+              "id": "fld-1a2ccded689-2",
+              "key": "id",
+              "name": "部门id",
+              "comment": "",
+              "dataType": "VARCHAR",
+              "length": "",
+              "scale": "",
+              "primaryKey": true,
+              "notNull": false,
+              "autoIncrement": false,
+              "defaultValue": ""
+            },
+            {
+              "id": "fld-1a2ccdf0539-3",
+              "key": "name",
+              "name": "部门名称",
+              "comment": "",
+              "dataType": "VARCHAR",
+              "length": "",
+              "scale": "",
+              "primaryKey": false,
+              "notNull": false,
+              "autoIncrement": false,
+              "defaultValue": ""
+            }
+          ]
+        },
+        {
+          "id": "tbl-1a2cd12edca-0",
+          "key": "computer",
+          "name": "电脑设备",
+          "comment": "",
+          "groupId": "grp-1a2ccccba12-1",
+          "fields": [
+            {
+              "id": "fld-1a2cd1316e9-1",
+              "key": "id",
+              "name": "电脑id",
+              "comment": "",
+              "dataType": "VARCHAR",
+              "length": "",
+              "scale": "",
+              "primaryKey": true,
+              "notNull": false,
+              "autoIncrement": false,
+              "defaultValue": ""
+            },
+            {
+              "id": "fld-1a2cd1340b5-2",
+              "key": "brand",
+              "name": "品牌",
+              "comment": "",
+              "dataType": "VARCHAR",
+              "length": "",
+              "scale": "",
+              "primaryKey": false,
+              "notNull": false,
+              "autoIncrement": false,
+              "defaultValue": ""
+            },
+            {
+              "id": "fld-1a2cd13cd38-3",
+              "key": "purchase_date",
+              "name": "购入日期",
+              "comment": "",
+              "dataType": "DATE",
+              "length": "",
+              "scale": "",
+              "primaryKey": false,
+              "notNull": false,
+              "autoIncrement": false,
+              "defaultValue": ""
+            }
+          ]
+        }
+      ],
+      "tableOverrides": [],
       "addedGroups": [
         {
           "id": "grp-1a2ccccba12-1",
           "name": "第一分公司"
         }
       ],
-      "addedTables": [
-        {
-          "comment": "",
-          "fields": [
-            {
-              "autoIncrement": false,
-              "comment": "",
-              "dataType": "VARCHAR",
-              "defaultValue": "",
-              "id": "fld-1a2cccd9565-4",
-              "key": "id",
-              "length": "",
-              "name": "员工id",
-              "notNull": false,
-              "primaryKey": true,
-              "scale": ""
-            },
-            {
-              "autoIncrement": false,
-              "comment": "",
-              "dataType": "VARCHAR",
-              "defaultValue": "",
-              "id": "fld-1a2cccdc6ba-5",
-              "key": "name",
-              "length": "",
-              "name": "员工名",
-              "notNull": false,
-              "primaryKey": false,
-              "scale": ""
-            },
-            {
-              "autoIncrement": false,
-              "comment": "",
-              "dataType": "SMALLINT",
-              "defaultValue": "",
-              "id": "fld-1a2cccdfdfc-6",
-              "key": "level",
-              "length": "",
-              "name": "员工级别",
-              "notNull": false,
-              "primaryKey": false,
-              "scale": ""
-            },
-            {
-              "autoIncrement": false,
-              "comment": "",
-              "dataType": "VARCHAR",
-              "defaultValue": "",
-              "id": "fld-1a2ccde33cd-0",
-              "key": "department_id",
-              "length": "",
-              "name": "部门id",
-              "notNull": false,
-              "primaryKey": false,
-              "scale": ""
-            }
-          ],
-          "groupId": "grp-1a2ccccba12-1",
-          "id": "tbl-1a2cccce9e6-2",
-          "key": "stuff",
-          "name": "员工"
-        },
-        {
-          "comment": "",
-          "fields": [
-            {
-              "autoIncrement": false,
-              "comment": "",
-              "dataType": "VARCHAR",
-              "defaultValue": "",
-              "id": "fld-1a2ccce38d9-7",
-              "key": "id",
-              "length": "",
-              "name": "公车id",
-              "notNull": false,
-              "primaryKey": true,
-              "scale": ""
-            },
-            {
-              "autoIncrement": false,
-              "comment": "",
-              "dataType": "VARCHAR",
-              "defaultValue": "",
-              "id": "fld-1a2ccce6cba-8",
-              "key": "brand",
-              "length": "",
-              "name": "品牌",
-              "notNull": false,
-              "primaryKey": false,
-              "scale": ""
-            },
-            {
-              "autoIncrement": false,
-              "comment": "",
-              "dataType": "VARCHAR",
-              "defaultValue": "",
-              "id": "fld-1a2ccceb0a2-9",
-              "key": "car_no",
-              "length": "",
-              "name": "车牌号",
-              "notNull": false,
-              "primaryKey": false,
-              "scale": ""
-            },
-            {
-              "autoIncrement": false,
-              "comment": "",
-              "dataType": "SMALLINT",
-              "defaultValue": "",
-              "id": "fld-1a2cccf1b24-a",
-              "key": "seat_count",
-              "length": "",
-              "name": "座位数",
-              "notNull": false,
-              "primaryKey": false,
-              "scale": ""
-            }
-          ],
-          "groupId": "grp-1a2ccccba12-1",
-          "id": "tbl-1a2cccd5df1-3",
-          "key": "car",
-          "name": "公车"
-        },
-        {
-          "comment": "",
-          "fields": [
-            {
-              "autoIncrement": false,
-              "comment": "",
-              "dataType": "VARCHAR",
-              "defaultValue": "",
-              "id": "fld-1a2ccded689-2",
-              "key": "id",
-              "length": "",
-              "name": "部门id",
-              "notNull": false,
-              "primaryKey": true,
-              "scale": ""
-            },
-            {
-              "autoIncrement": false,
-              "comment": "",
-              "dataType": "VARCHAR",
-              "defaultValue": "",
-              "id": "fld-1a2ccdf0539-3",
-              "key": "name",
-              "length": "",
-              "name": "部门名称",
-              "notNull": false,
-              "primaryKey": false,
-              "scale": ""
-            }
-          ],
-          "groupId": "grp-1a2ccccba12-1",
-          "id": "tbl-1a2ccdea55f-1",
-          "key": "department",
-          "name": "部门"
-        }
-      ],
-      "deletedRelations": [],
-      "deletedTables": [],
       "groupOverrides": [],
+      "deletedRelations": [],
       "relationOverrides": [
         {
-          "diagram": "默认关系图",
           "id": "dbManer-rel-1a2ccdf4d8a-4",
           "relation": "n:1",
-          "sourceField": "department_id",
+          "diagram": "默认关系图",
           "sourceTable": "stuff",
-          "targetField": "id",
-          "targetTable": "department"
+          "sourceField": "department_id",
+          "targetTable": "department",
+          "targetField": "id"
+        },
+        {
+          "id": "dbManer-rel-1a2cd147ea1-5",
+          "relation": "1:1",
+          "diagram": "默认关系图",
+          "sourceTable": "stuff",
+          "sourceField": "computer_id",
+          "targetTable": "computer",
+          "targetField": "id"
         }
-      ],
-      "tableOverrides": []
+      ]
     }
-  },
-  "version": 1
+  }
 }
