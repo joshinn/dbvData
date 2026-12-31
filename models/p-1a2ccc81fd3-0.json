@@ -1,0 +1,17 @@
+{
+  "dataTypeMapping": {
+    "mappings": []
+  },
+  "dbConn": [],
+  "dbConns": [],
+  "describe": "real repo e2e",
+  "diagrams": [],
+  "domains": [],
+  "entities": [],
+  "name": "同步测试项目",
+  "profile": {
+    "dataTypeSupports": []
+  },
+  "version": "",
+  "viewGroups": []
+}

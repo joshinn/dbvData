@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "entry": {
+    "id": "p-1a2ccc81fd3-0",
+    "fileName": "同步测试项目.json",
+    "importedAtMs": 1798731997139,
+    "name": "同步测试项目",
+    "description": "real repo e2e",
+    "databases": []
+  }
+}
