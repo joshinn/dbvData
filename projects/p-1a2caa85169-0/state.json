@@ -15,7 +15,7 @@
         "driver": "com.mysql.cj.jdbc.Driver",
         "host": "127.0.0.1",
         "port": 3308,
-        "database": "hpms",
+        "database": "万家寨",
         "endpoint": "127.0.0.1:3308",
         "dbTypeId": "29D1CE08-4C35-4D2D-AAA9-23D93305B52E"
       },
@@ -67,6 +67,47 @@
         "endpoint": "",
         "dbTypeId": "dbv-type-generic"
       }
-    ]
+    ],
+    "schema": {
+      "deletedTables": [],
+      "addedTables": [],
+      "tableOverrides": [
+        {
+          "originalKey": "inspection_team",
+          "key": null,
+          "name": null,
+          "groupId": null,
+          "comment": null,
+          "properties": null,
+          "deletedFields": [],
+          "fieldOverrides": [],
+          "addedFields": [],
+          "deletedIndexes": [],
+          "indexOverrides": [],
+          "addedIndexes": [
+            {
+              "key": "team_name_order",
+              "caption": "班组名索引",
+              "unique": false,
+              "comment": "",
+              "fields": [
+                {
+                  "key": "TEAM_NAME",
+                  "order": "A"
+                },
+                {
+                  "key": "TEAM_LEADER_ID",
+                  "order": "A"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "addedGroups": [],
+      "groupOverrides": [],
+      "deletedRelations": [],
+      "relationOverrides": []
+    }
   }
 }
