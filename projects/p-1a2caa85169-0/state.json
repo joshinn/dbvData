@@ -108,6 +108,28 @@
       "groupOverrides": [],
       "deletedRelations": [],
       "relationOverrides": []
-    }
+    },
+    "dicts": [
+      {
+        "id": "dbManer-dict-1a2d213a6ce-0",
+        "defKey": "team",
+        "defName": "班组",
+        "intro": "",
+        "items": [
+          {
+            "id": "dbManer-dict-item-1a2d213a6ce-1",
+            "defKey": "123",
+            "defName": "123",
+            "parentKey": "321",
+            "sort": "321",
+            "intro": "3123",
+            "enabled": true,
+            "attr1": "",
+            "attr2": "",
+            "attr3": ""
+          }
+        ]
+      }
+    ]
   }
 }
